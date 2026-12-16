@@ -1,42 +1,30 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <meta charset='utf-8'>
-    <meta http-equiv='X-UA-Compatible' content='IE=edge'>
-    <title>Animation</title>
-    <meta name='viewport' content='width=device-width, initial-scale=1'>
-    <link rel='stylesheet' type='text/css' media='screen' href='css/main.css'>
-    <script src='javascript/main.js'></script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Thank you, COVID-19 fighters</title>
+  <link rel="stylesheet" href="css/main.css">
+  <script src="javascript/main.js" defer></script>
 </head>
 <body>
-    
-    <img id="main" src="images/indiadoctor-removebg-preview.png" />
+  <header>
+    <h1>Thank you to all <span>COVID-19 fighters</span></h1>
+    <p>They stood between us and the virus. Tap one to help them out.</p>
+  </header>
 
-<div id="parent">
-    <h1>Thank you to all covid-19 fighters</h1>    
-            <img id="c1" class="child"  src="images/corona-removebg-preview.png" />
-            <img id="c2" class="child" src="images/corona-removebg-preview.png" />
-            <img id="c3" class="child" src="images/corona-removebg-preview.png" />
-            <img id="c4" class="child" src="images/corona-removebg-preview.png" />
-            <img id="c5" class="child" src="images/corona-removebg-preview.png" />
-            <img id="c6" class="child" src="images/corona-removebg-preview.png" />
-            <img id="c7" class="child" src="images/corona-removebg-preview.png" />
-            <img id="c8" class="child" src="images/corona-removebg-preview.png" />
-            <img id="c9" class="child" src="images/corona-removebg-preview.png" />
-            <img id="c10" class="child" src="images/corona-removebg-preview.png" />
-            <img id="c11" class="child" src="images/corona-removebg-preview.png" />
-            <img id="c12" class="child" src="images/corona-removebg-preview.png" />
-            <img id="c13" class="child" src="images/corona-removebg-preview.png" />
-            <img id="c14" class="child" src="images/corona-removebg-preview.png" />
-            <img id="c15" class="child" src="images/corona-removebg-preview.png" />
-            <img id="c16" class="child" src="images/corona-removebg-preview.png" />
-            <img id="c17" class="child" src="images/corona-removebg-preview.png" />
-            <img id="c18" class="child" src="images/corona-removebg-preview.png" />
-        </img>
-    
-    </div>
-</div>
+  <main class="heroes">
+    <img src="images/nurse.svg" alt="A nurse in teal scrubs holding a clipboard">
+    <img src="images/doctor.svg" alt="A doctor in a white coat and mask">
+    <img src="images/sanitizer.svg" alt="A sanitation worker in a protective suit with a sprayer">
+  </main>
 
+  <div class="ground"></div>
+  <canvas id="scene" aria-hidden="true"></canvas>
 
+  <footer>
+    <output id="score">0 viruses stopped</output>
+    <button id="pause" type="button">Pause</button>
+  </footer>
 </body>
 </html>
